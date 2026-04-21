@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato — Ruído Estúdios</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark"><span>R</span></div>
+        <span class="logo-text">RUÍDO<span>.</span></span>
+      </a>
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="artistas.html">Artistas</a></li>
+          <li><a href="estudio.html">Estúdio</a></li>
+          <li><a href="contato.html" class="active">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">// Fale com a gente</p>
+      <h1>CONTATO</h1>
+      <p>Quer agendar uma sessão, tirar dúvidas ou só bater um papo sobre música? Manda mensagem — respondemos em até 24 horas.</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section style="padding-bottom: 5rem;">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- Info -->
+        <div class="contact-info">
+          <h2>VEM NOS<br>VISITAR</h2>
+          <p>
+            Estamos localizados no centro de Salinas, MG.
+            Atendemos com hora marcada de segunda a sábado.
+            Se preferir, ligue ou mande mensagem pelo WhatsApp.
+          </p>
+          <div class="contact-detail">
+            <div class="detail-item">
+              <span class="icon">📍</span>
+              <div class="text">
+                <h5>Endereço</h5>
+                <p>Rua do Som, 42 — Centro<br>Salinas, MG — 39560-000</p>
+              </div>
+            </div>
+            <div class="detail-item">
+              <span class="icon">📞</span>
+              <div class="text">
+                <h5>Telefone / WhatsApp</h5>
+                <p>(38) 99999-0000</p>
+              </div>
+            </div>
+            <div class="detail-item">
+              <span class="icon">✉️</span>
+              <div class="text">
+                <h5>E-mail</h5>
+                <p>contato@ruidoestudios.com</p>
+              </div>
+            </div>
+            <div class="detail-item">
+              <span class="icon">🕐</span>
+              <div class="text">
+                <h5>Horários</h5>
+                <p>Seg–Sex: 9h às 22h<br>Sáb: 10h às 20h<br>Dom: Sob agendamento</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 2rem;">
+            <p style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem;">Redes sociais</p>
+            <div class="footer-socials">
+              <a href="#">Instagram</a>
+              <a href="#">YouTube</a>
+              <a href="#">Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form">
+          <div class="form-card">
+            <h3>AGENDE SUA SESSÃO</h3>
+
+            <!-- Controle 1 + 2: nome e email -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome completo *</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail *</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+              </div>
+            </div>
+
+            <!-- Controle 3: telefone -->
+            <div class="form-group-full">
+              <label for="telefone">Telefone / WhatsApp</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" />
+            </div>
+
+            <!-- Controle 4: select de serviço -->
+            <div class="form-group-full">
+              <label for="servico">Serviço de interesse *</label>
+              <select id="servico" name="servico" required>
+                <option value="" disabled selected>Selecione um serviço...</option>
+                <option value="gravacao">Gravação</option>
+                <option value="mixagem">Mixagem</option>
+                <option value="masterizacao">Masterização</option>
+                <option value="producao">Produção Musical</option>
+                <option value="pacote-demo">Pacote Demo (4h)</option>
+                <option value="pacote-single">Pacote Single (8h)</option>
+                <option value="pacote-album">Pacote Álbum (semana)</option>
+              </select>
+            </div>
+
+            <!-- Controle 5: data preferida -->
+            <div class="form-group-full">
+              <label for="data">Data preferida para a sessão</label>
+              <input type="date" id="data" name="data" />
+            </div>
+
+            <!-- Controle 6: gênero musical (radio buttons) -->
+            <div style="margin-bottom: 1.25rem;">
+              <p style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.75rem;">Gênero musical</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+                <div class="form-check">
+                  <input type="radio" id="rock" name="genero" value="rock" />
+                  <label for="rock">Rock / Metal</label>
+                </div>
+                <div class="form-check">
+                  <input type="radio" id="mpb" name="genero" value="mpb" />
+                  <label for="mpb">MPB / Regional</label>
+                </div>
+                <div class="form-check">
+                  <input type="radio" id="rap" name="genero" value="rap" />
+                  <label for="rap">Hip-Hop / Rap</label>
+                </div>
+                <div class="form-check">
+                  <input type="radio" id="eletronico" name="genero" value="eletronico" />
+                  <label for="eletronico">Eletrônico</label>
+                </div>
+                <div class="form-check">
+                  <input type="radio" id="outros" name="genero" value="outros" />
+                  <label for="outros">Outros</label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Controle 7: mensagem (textarea) -->
+            <div class="form-group-full">
+              <label for="mensagem">Mensagem / Detalhes do projeto *</label>
+              <textarea id="mensagem" name="mensagem" placeholder="Conte um pouco sobre seu projeto, número de músicas, formação, referências..." required></textarea>
+            </div>
+
+            <!-- Controle 8: como ficou sabendo (select) -->
+            <div class="form-group-full">
+              <label for="como">Como ficou sabendo do Ruído?</label>
+              <select id="como" name="como">
+                <option value="" disabled selected>Selecione...</option>
+                <option value="instagram">Instagram</option>
+                <option value="indicacao">Indicação de amigo</option>
+                <option value="google">Google</option>
+                <option value="youtube">YouTube</option>
+                <option value="outro">Outro</option>
+              </select>
+            </div>
+
+            <!-- Controle 9: newsletter checkbox -->
+            <div class="form-check" style="margin-bottom: 1.5rem;">
+              <input type="checkbox" id="newsletter" name="newsletter" value="sim" />
+              <label for="newsletter">Quero receber novidades e promoções do Ruído Estúdios por e-mail.</label>
+            </div>
+
+            <button type="button" class="btn btn-primary" style="width: 100%; font-size: 0.85rem;" onclick="handleSubmit()">
+              Enviar mensagem →
+            </button>
+
+            <div id="success-msg" style="display:none; margin-top: 1.25rem; padding: 1rem; background: rgba(232, 255, 71, 0.08); border: 1px solid var(--accent); border-radius: 4px; font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent);">
+              ✓ Mensagem enviada! Entraremos em contato em até 24h.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MAP PLACEHOLDER ===== -->
+  <section style="padding: 5rem 0; border-top: 1px solid var(--border);">
+    <div class="container">
+      <p class="section-sub">// Localização</p>
+      <h2 class="section-title">COMO CHEGAR</h2>
+      <div style="margin-top: 2rem; background: var(--surface); border: 1px solid var(--border); border-radius: 4px; aspect-ratio: 16/5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem;">
+        <span style="font-size: 3rem;">📍</span>
+        <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted);">Rua do Som, 42 — Centro — Salinas, MG</p>
+        <a href="https://maps.google.com" target="_blank" class="btn btn-outline" style="margin-top: 0.5rem; font-size: 0.75rem;">Ver no Google Maps →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Ruído Estúdios</h4>
+          <p>Estúdio de gravação profissional<br>em Salinas, Norte de Minas Gerais.</p>
+          <div class="footer-socials">
+            <a href="#">IG</a>
+            <a href="#">YT</a>
+            <a href="#">SP</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <a href="index.html">Início</a><br>
+          <a href="artistas.html">Artistas</a><br>
+          <a href="estudio.html">Estúdio</a><br>
+          <a href="contato.html">Contato</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <p>📍 Rua do Som, 42 — Salinas, MG</p>
+          <p>📞 (38) 99999-0000</p>
+          <p>✉️ contato@ruidoestudios.com</p>
+        </div>
+        <div class="footer-col">
+          <h4>Horários</h4>
+          <p>Segunda a Sexta: 9h–22h</p>
+          <p>Sábado: 10h–20h</p>
+          <p>Domingo: Sob agendamento</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Ruído Estúdios — Todos os direitos reservados.</p>
+        <p>Conteúdo fictício para fins educacionais.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('nav-toggle');
+    const nav = document.getElementById('main-nav');
+    toggle.addEventListener('click', () => nav.classList.toggle('open'));
+
+    function handleSubmit() {
+      const nome = document.getElementById('nome').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const mensagem = document.getElementById('mensagem').value.trim();
+      if (!nome || !email || !mensagem) {
+        alert('Por favor, preencha os campos obrigatórios (*).');
+        return;
+      }
+      document.getElementById('success-msg').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
