@@ -1,6 +1,6 @@
 # Ruído Estúdios — Atividade #05 CSS
 
-**Nome completo:** [Seu Nome Aqui]
+**Nome completo:** Kauan Pereira Rocha
 
 ## Descrição
 
